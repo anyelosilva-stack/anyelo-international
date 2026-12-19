@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anyelo International · Comercio internacional con China</title>
-<meta name="description" content="¿Quieres comprar en China pero no sabes a quién le estás girando la plata? Vamos a la fábrica antes de que pagues. Verificación, negociación, inspección y embarque desde China.">
+<meta name="description" content="¿Quieres importar desde China, pero el miedo a perder tu inversión te frena? Verificamos a tu proveedor en la fábrica antes de que pagues. Verificación, negociación, inspección y embarque desde China.">
 <meta property="og:title" content="Anyelo International · Conectando oportunidades desde China">
 <meta property="og:description" content="Vamos a la fábrica antes de que pagues. Verificación, negociación, inspección y embarque desde China.">
 <meta property="og:image" content="https://anyelointernational.com/img/og.jpg">
@@ -40,8 +40,8 @@ h2{font-size:clamp(38px,4.8vw,66px);margin:20px 0 22px;max-width:900px}
 /* nav */
 nav{position:sticky;top:0;z-index:30;background:rgba(18,17,16,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
-.logo{font-family:"Cormorant Garamond",serif;font-size:20px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:14px;white-space:nowrap}
-.logo img{height:46px;width:auto}
+.logo{font-family:"Cormorant Garamond",serif;font-size:20px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:12px;white-space:nowrap}
+.logo img{height:34px;width:auto;opacity:.95}
 nav ul{display:flex;gap:32px;list-style:none;font-size:14px;color:var(--muted)}
 nav ul a{text-decoration:none;transition:color .2s}
 nav ul a:hover{color:var(--ink)}
@@ -120,6 +120,15 @@ nav ul a:hover{color:var(--ink)}
 .steps b{display:block;font-size:12px;letter-spacing:.24em;color:var(--cu2);margin-bottom:14px}
 .steps h4{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:28px;line-height:1.1;margin-bottom:10px}
 .steps p{color:var(--muted);font-size:15px}
+/* galería */
+.gal{columns:3;column-gap:18px;margin-top:60px}
+.gal figure{break-inside:avoid;margin:0 0 18px;position:relative;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+.gal img{width:100%;transition:transform .7s}
+.gal figure:hover img{transform:scale(1.03)}
+.gal figcaption{padding:14px 16px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line)}
+.gal figcaption b{display:block;color:var(--ink);font-weight:500;font-size:14.5px}
+@media(max-width:1100px){.gal{columns:2}}
+@media(max-width:700px){.gal{columns:1}}
 /* prueba */
 .proof{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:60px}
 .proof figure{position:relative;overflow:hidden;border:1px solid var(--line);background:var(--bg2);margin:0}
@@ -184,7 +193,7 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
 @media(max-width:1000px){
   nav ul,nav .btn{display:none}
   nav .wrap{height:64px}
-  .logo{font-size:14px;letter-spacing:.12em;gap:10px}.logo img{height:38px}
+  .logo{font-size:14px;letter-spacing:.12em;gap:10px}.logo img{height:28px}
   section{padding:80px 0}
   .wrap{padding:0 22px}
   .hero{min-height:0;display:flex;flex-direction:column;align-items:stretch}
@@ -226,10 +235,9 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
   <div class="wrap">
     <div class="kicker">Comercio internacional con China</div>
     <h1>Conectando oportunidades <em>desde China.</em></h1>
-    <p class="q">¿Quieres comprar en China pero no sabes a quién le estás girando la plata?</p>
-    <p class="a">Haces bien en dudar. <b>Nosotros vamos a la fábrica antes de que pagues.</b></p>
+    <p class="q">¿Quieres importar desde China, pero el miedo a perder tu dinero te frena porque no sabes a quién le estás pagando realmente?</p>
+    <p class="a">Si ese es tu caso, empezaste bien. Dudar de que tu proveedor sea quien dice ser es el punto de partida correcto. <b>Nosotros lo comprobamos en la fábrica antes de que pagues.</b></p>
     <div class="cta"><a class="btn" href="https://calendly.com/anyelointernational/30min" target="_blank" rel="noopener">Agendar asesoría gratis →</a><a class="btn ghost" href="#diagnostico">Cuéntanos tu proyecto</a></div>
-    <div class="note"><i></i>30 minutos, sin costo. Tres espacios al día.</div>
   </div>
   <div class="cap">Shanghái · China</div>
 </header>
@@ -246,22 +254,22 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
   <div class="stick rv">
     <div class="kicker">Lo que nadie te cuenta</div>
     <h2>Comprar a ciegas en China sale caro.</h2>
-    <p class="lead">No es mala suerte. Es comprar desde lejos, por chat, sin nadie que vaya y mire.</p>
+    <p class="lead">No es mala suerte. Es comprar con desconocimiento, por WeChat y sin un equipo profesional al otro lado del mundo.</p>
   </div>
   <div class="rv">
     <ul class="pains">
       <li><div><b>El que te responde rápido casi nunca es la fábrica.</b><span>Es un intermediario, y su comisión va dentro de tu precio.</span></div></li>
       <li><div><b>Las fotos y el catálogo no prueban nada.</b><span>Cualquiera las descarga y arma una oficina con ellas.</span></div></li>
-      <li><div><b>Giras el anticipo y el trato cambia.</b><span>Ya no contestan igual, y los tiempos empiezan a correrse.</span></div></li>
+      <li><div><b>Pagas el anticipo y el trato cambia.</b><span>Ya no contestan igual, y los tiempos empiezan a correrse.</span></div></li>
       <li><div><b>La mercancía llega distinta a la muestra.</b><span>Nadie la revisó antes de embarcar.</span></div></li>
       <li><div><b>El agente que prometió todo deja de responder.</b><span>Justo cuando aparece el problema.</span></div></li>
     </ul>
-    <div class="way">Todo eso se resuelve de una sola forma. Teniendo a alguien en China que vaya, mire y responda.</div>
+    <div class="way">Todo eso se resuelve de una sola forma. Teniendo un equipo en China que se encargue de tu operación.</div>
   </div>
 </div></section>
 
 <section class="band"><div class="im" style="background-image:url('img/ai-megafabrica.jpg')"></div><div class="wrap rv">
-  <p>Antes de girar un dólar, <em>alguien tiene que entrar a la fábrica.</em></p>
+  <p>Antes de pagar el anticipo, <em>alguien tiene que entrar a la fábrica.</em></p>
 </div></section>
 
 <section id="asi"><div class="wrap">
@@ -333,14 +341,20 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
   <div class="rv">
     <div class="kicker">En terreno</div>
     <h2>Estamos donde se fabrica.</h2>
-    <p class="lead">Fábricas, bodegas, ferias y mesas de negociación. Estas fotos son nuestras, de operaciones reales.</p>
+    <p class="lead">Ferias, fábricas, delegaciones y mesas de negociación. Esto no se aprende en un curso. Se aprende estando aquí.</p>
   </div>
-  <div class="proof rv">
-    <figure><img src="img/real-cargue-1.jpg" alt="Cargue de contenedor en bodega" loading="lazy"><figcaption><b>Cargue de contenedor</b>Bodega de consolidación · China</figcaption></figure>
-    <figure><img src="img/real-cargue-2.jpg" alt="Mercancía entrando al contenedor" loading="lazy"><figcaption><b>Mercancía revisada antes de embarcar</b>Septiembre 2026</figcaption></figure>
-    <figure><img src="img/g-fabrica-foshan.jpg" alt="Verificación de fábrica en Foshan" loading="lazy" style="object-position:50% 30%"><figcaption><b>Verificación de fábrica</b>Foshan, Guangdong</figcaption></figure>
-    <figure><img src="img/g-negociacion.jpg" alt="Mesa de negociación" loading="lazy"><figcaption><b>Negociación en persona</b>Con el proveedor, en su idioma</figcaption></figure>
-    <figure><img src="img/g-camaras-yiwu.jpg" alt="Delegación de cámaras de comercio colombianas en Yiwu" loading="lazy"><figcaption><b>Empresarios colombianos en Yiwu</b>Delegación de cámaras de comercio</figcaption></figure>
+  <div class="gal rv">
+    <figure><img src="img/g-ciie-entrevista.jpg" alt="" loading="lazy"><figcaption><b>CIIE · Shanghái</b>La feria de importación de productos extranjeros más grande de China</figcaption></figure>
+    <figure><img src="img/g-ace-shanghai.jpg" alt="" loading="lazy"><figcaption><b>ACE 2026 · Feria Internacional de Agroquímicos</b>Shanghái, octubre 2026</figcaption></figure>
+    <figure><img src="img/g-grupo-empresarial.jpg" alt="Visita de grupo empresarial colombiano en China" loading="lazy"><figcaption><b>Visita de grupo empresarial colombiano en China</b></figcaption></figure>
+    <figure><img src="img/g-ciie-necc.jpg" alt="" loading="lazy"><figcaption><b>Centro Nacional de Exposiciones de Shanghái</b>Sede de la CIIE</figcaption></figure>
+    <figure><img src="img/g-fabrica-foshan.jpg" alt="" loading="lazy"><figcaption><b>Verificación de fábricas</b>Foshan, Guangdong</figcaption></figure>
+    <figure><img src="img/ai-bodega.jpg" alt="" loading="lazy"><figcaption><b>Consolidación y cargue de contenedores</b>Imagen ilustrativa</figcaption></figure>
+    <figure><img src="img/g-pet-fair.jpg" alt="" loading="lazy"><figcaption><b>Pet Fair Asia 2026</b>Shanghái</figcaption></figure>
+    <figure><img src="img/g-pudong.jpg" alt="" loading="lazy"><figcaption><b>Conexiones mundiales</b>The Bund, Shanghái</figcaption></figure>
+    <figure><img src="img/g-certificado.jpg" alt="" loading="lazy"><figcaption><b>Primer certificado de lengua y cultura china</b>Yiwu Industrial &amp; Commercial College</figcaption></figure>
+    <figure><img src="img/g-feria-stand.jpg" alt="" loading="lazy"><figcaption><b>Recorriendo pabellones</b>Cada feria es un mapa de tendencias</figcaption></figure>
+    <figure><img src="img/g-chongqing-world.jpg" alt="" loading="lazy"><figcaption><b>Chongqing</b>El mundo es de quien va a buscarlo.</figcaption></figure>
   </div>
   <p class="who rv">Anyelo Silva dirige la operación desde China. Lo que hacemos cada día está en <a href="https://www.instagram.com/anyelo.international/" target="_blank" rel="noopener">@anyelo.international</a></p>
 </div></section>
@@ -384,7 +398,6 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
   <h2>El primer paso no cuesta nada.</h2>
   <p class="lead">30 minutos conmigo. Me cuentas qué quieres traer y te digo si es viable, cuánto puede costar y por dónde empezar.</p>
   <a class="btn" href="https://calendly.com/anyelointernational/30min" target="_blank" rel="noopener">Agendar asesoría gratis →</a>
-  <div class="scar">Atiendo tres asesorías al día</div>
 </div></section>
 
 <section class="cta-f" id="diagnostico"><div class="wrap">
@@ -427,7 +440,7 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
   <div>Anyelo International · China · 2026</div>
   <div><a href="mailto:support@anyelointernational.com">support@anyelointernational.com</a> · <a href="https://www.instagram.com/anyelo.international/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/in/anyelosilva10" target="_blank" rel="noopener">LinkedIn</a> · WhatsApp <a href="https://wa.me/8618205891944" target="_blank" rel="noopener">China</a> / <a href="https://wa.me/message/ZZHAI3IR7BRHH1" target="_blank" rel="noopener">Colombia</a></div>
   <div>No vendemos cursos ni prometemos ganancias.</div>
-  <div class="fine">Las fotos de la sección En terreno son reales. Las demás imágenes de fábricas y puertos son ilustrativas.</div>
+  <div class="fine">Las imágenes de fábricas, puertos y bodega son ilustrativas. Las demás fotos son reales.</div>
 </div></footer>
 
 <div class="bar">
