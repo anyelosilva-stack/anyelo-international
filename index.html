@@ -3,200 +3,233 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anyelo International · Conectando oportunidades desde China</title>
-<meta name="description" content="Soy Anyelo Silva. Conecto empresarios con proveedores confiables en China, minimizando riesgos. Vivo en Yiwu: soy los ojos y las manos de quienes confían en mí.">
+<title>Anyelo International · Comercio internacional con China</title>
+<meta name="description" content="¿Quieres comprar en China pero no sabes a quién le estás girando la plata? Vamos a la fábrica antes de que pagues. Verificación, negociación, inspección y embarque desde China.">
 <meta property="og:title" content="Anyelo International · Conectando oportunidades desde China">
-<meta property="og:description" content="Conecto empresarios con proveedores confiables en China, minimizando riesgos. Vivo aquí: soy los ojos y las manos de quienes confían en mí.">
+<meta property="og:description" content="Vamos a la fábrica antes de que pagues. Verificación, negociación, inspección y embarque desde China.">
 <meta property="og:image" content="https://anyelointernational.com/img/og.jpg">
 <meta property="og:type" content="website">
+<link rel="icon" href="img/favicon.ico" sizes="any">
 <link rel="icon" href="img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <meta name="theme-color" content="#121110">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#121110;--bg2:#1A1816;--panel:#25211E;--line:rgba(242,236,228,.12);--ink:#F2ECE4;--muted:#B9AE9F;--sand:#D5B998;--cu:#C46F3C;--cu2:#D9884F}
+:root{--bg:#121110;--bg2:#181614;--panel:#211D1A;--line:rgba(242,236,228,.11);--line2:rgba(242,236,228,.2);--ink:#F2ECE4;--muted:#B5AA9B;--sand:#D5B998;--cu:#C46F3C;--cu2:#DB8B52}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{display:block;max-width:100%}
 a{color:inherit}
-h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:-.01em;line-height:1.04}
-.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
-.kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--cu2);font-weight:600;display:flex;align-items:center;gap:14px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:-.012em;line-height:1.03;text-wrap:balance}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+.kicker{font-size:12px;letter-spacing:.26em;text-transform:uppercase;color:var(--cu2);font-weight:600;display:flex;align-items:center;gap:14px}
 .kicker:before{content:"";width:28px;height:1px;background:var(--cu);flex:none}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--cu);color:#fff;padding:16px 28px;border-radius:4px;font-weight:600;text-decoration:none;font-size:15px;transition:background .2s;border:0;cursor:pointer;font-family:inherit}
-.btn:hover{background:var(--cu2)}
-.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.btn.ghost:hover{background:rgba(255,255,255,.04)}
-section{padding:110px 0;border-top:1px solid var(--line)}
-h2{font-size:clamp(36px,4.4vw,60px);margin:18px 0 20px;max-width:860px}
-.lead{color:var(--muted);font-size:19px;max-width:660px}
-.lead+.lead{margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--cu);color:#fff;padding:17px 30px;border-radius:3px;font-weight:600;text-decoration:none;font-size:15px;letter-spacing:.01em;transition:background .2s,transform .2s;border:0;cursor:pointer;font-family:inherit}
+.btn:hover{background:var(--cu2);transform:translateY(-1px)}
+.btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line2)}
+.btn.ghost:hover{background:rgba(255,255,255,.05)}
+.btn small{font-weight:400;opacity:.85}
+section{padding:128px 0;position:relative}
+h2{font-size:clamp(38px,4.8vw,66px);margin:20px 0 22px;max-width:900px}
+.lead{color:var(--muted);font-size:19.5px;max-width:640px}
+.lead+.lead{margin-top:16px}
+.lead b{color:var(--ink);font-weight:500}
 /* nav */
-nav{position:sticky;top:0;z-index:9;background:rgba(18,17,16,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{font-family:"Cormorant Garamond",serif;font-size:22px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:12px}
-.logo:before{content:"";width:3px;height:22px;background:var(--cu)}
-nav ul{display:flex;gap:30px;list-style:none;font-size:14px;color:var(--muted)}
-nav ul a{text-decoration:none}
+nav{position:sticky;top:0;z-index:30;background:rgba(18,17,16,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-family:"Cormorant Garamond",serif;font-size:20px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;display:flex;align-items:center;gap:14px;white-space:nowrap}
+.logo img{height:46px;width:auto}
+nav ul{display:flex;gap:32px;list-style:none;font-size:14px;color:var(--muted)}
+nav ul a{text-decoration:none;transition:color .2s}
 nav ul a:hover{color:var(--ink)}
 /* hero */
-.hero{border-top:0;padding:0;position:relative;min-height:min(92vh,880px);display:flex;align-items:center;overflow:hidden}
-.hero .bg{position:absolute;inset:0}
-.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:60% 55%}
-.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,17,16,.94) 0%,rgba(18,17,16,.80) 32%,rgba(18,17,16,.25) 60%,rgba(18,17,16,.10) 100%),linear-gradient(0deg,var(--bg) 0%,rgba(18,17,16,0) 26%)}
-.hero .wrap{position:relative;width:100%;padding-top:110px;padding-bottom:120px}
-.hero h1{font-size:clamp(46px,6.4vw,92px);margin:26px 0 24px;max-width:760px}
+.hero{padding:0;min-height:min(92vh,900px);display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0 0 0 auto;width:66%}
+.hero .bg img{width:100%;height:100%;object-fit:cover;object-position:38% 40%}
+.hero .bg:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(18,17,16,.84) 18%,rgba(18,17,16,.36) 42%,rgba(18,17,16,0) 64%),linear-gradient(0deg,var(--bg) 0%,rgba(18,17,16,0) 26%),linear-gradient(180deg,rgba(18,17,16,.5) 0%,rgba(18,17,16,0) 22%)}
+.hero .wrap{position:relative;width:100%;padding-top:96px;padding-bottom:120px}
+.hero h1{font-size:clamp(48px,6.6vw,98px);margin:28px 0 30px;max-width:680px}
 .hero h1 em{font-style:italic;color:var(--sand)}
-.hero p{color:var(--muted);font-size:19px;max-width:560px;margin-bottom:38px}
-.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
-.hero .cap{position:absolute;right:24px;bottom:22px;font-size:12.5px;color:var(--muted);letter-spacing:.04em}
+.hero .q{font-family:"Cormorant Garamond",serif;font-size:clamp(24px,2.3vw,31px);line-height:1.22;max-width:540px;color:var(--ink)}
+.hero .a{color:var(--muted);font-size:18.5px;max-width:480px;margin:16px 0 40px}
+.hero .a b{color:var(--ink);font-weight:500}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.hero .note{margin-top:20px;font-size:13.5px;color:var(--muted);display:flex;align-items:center;gap:10px}
+.hero .note i{width:7px;height:7px;border-radius:50%;background:var(--cu2);box-shadow:0 0 0 4px rgba(219,139,82,.18);flex:none}
+.hero .cap{position:absolute;right:52px;bottom:44px;font-size:12px;color:var(--muted);letter-spacing:.14em;text-transform:uppercase}
 /* stats */
 .stats{padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
 .stats .wrap{display:grid;grid-template-columns:repeat(5,1fr);padding:0}
-.stats div{padding:34px 24px;border-right:1px solid var(--line)}
+.stats div{padding:36px 26px;border-right:1px solid var(--line)}
 .stats div:last-child{border-right:0}
-.stats b{display:block;font-family:"Cormorant Garamond",serif;font-size:46px;font-weight:600;color:var(--sand);line-height:1}
-.stats small{color:var(--muted);font-size:13px;letter-spacing:.03em}
-/* intro */
-.intro{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center}
-.intro .pic{position:relative}
-.intro .pic img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border:1px solid var(--line)}
-.intro .pic span{position:absolute;left:16px;bottom:16px;background:rgba(18,17,16,.8);border:1px solid var(--line);padding:10px 14px;font-size:12.5px;color:var(--muted);backdrop-filter:blur(6px)}
-/* band with photo background */
-.band{position:relative;padding:150px 0;border-top:1px solid var(--line);background:#000;overflow:hidden}
-.band .bgimg{position:absolute;inset:0;background-size:cover;background-position:center 40%;opacity:.55}
-.band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0%,rgba(18,17,16,.35) 25%,rgba(18,17,16,.35) 75%,var(--bg) 100%)}
-.band .wrap{position:relative}
-.band blockquote{font-family:"Cormorant Garamond",serif;font-size:clamp(28px,3.6vw,46px);line-height:1.2;max-width:900px;text-shadow:0 2px 24px rgba(0,0,0,.6)}
-.band cite{display:block;margin-top:22px;font-style:normal;font-family:Inter;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--sand)}
-/* services */
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
-.card{border:1px solid var(--line);background:var(--panel);display:flex;flex-direction:column;overflow:hidden}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.95)}
-.card .body{padding:30px 30px 34px;flex:1;display:flex;flex-direction:column}
-.card .n{font-family:"Cormorant Garamond",serif;color:var(--cu2);font-size:20px}
-.card h3{font-size:30px;margin:10px 0 12px}
-.card p{color:var(--muted);font-size:15.5px;flex:1}
-.card .price{margin-top:22px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--sand)}
-/* fit */
-.fit{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:56px}
-.fit > div{padding:42px;border:1px solid var(--line);background:var(--bg2)}
-.fit .yes{border-color:rgba(196,111,60,.6)}
-.fit h3{font-size:31px;margin-bottom:22px}
+.stats b{display:block;font-family:"Cormorant Garamond",serif;font-size:50px;font-weight:600;color:var(--sand);line-height:1}
+.stats small{color:var(--muted);font-size:13px;letter-spacing:.02em}
+/* problema */
+.prob .grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:start}
+.prob .stick{position:sticky;top:120px}
+.pains{list-style:none;counter-reset:p}
+.pains li{counter-increment:p;display:grid;grid-template-columns:76px 1fr;gap:8px;padding:30px 0;border-top:1px solid var(--line)}
+.pains li:last-child{border-bottom:1px solid var(--line)}
+.pains li:before{content:"0" counter(p);font-family:"Cormorant Garamond",serif;font-size:38px;color:var(--cu2);line-height:1}
+.pains b{display:block;font-family:"Cormorant Garamond",serif;font-weight:500;font-size:28px;line-height:1.14;margin-bottom:8px}
+.pains span{color:var(--muted);font-size:16px}
+.way{margin-top:44px;padding:30px 34px;border-left:2px solid var(--cu);background:linear-gradient(90deg,rgba(196,111,60,.1),rgba(196,111,60,0));font-family:"Cormorant Garamond",serif;font-size:27px;line-height:1.26}
+/* banda con imagen */
+.band{padding:0;min-height:560px;display:flex;align-items:flex-end;overflow:hidden;background:#000}
+.band .im{position:absolute;inset:0;background-size:cover;background-position:center}
+.band:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--bg) 0%,rgba(18,17,16,.2) 28%,rgba(18,17,16,.3) 55%,var(--bg) 100%)}
+.band .wrap{position:relative;z-index:2;padding-top:200px;padding-bottom:84px;width:100%}
+.band p{font-family:"Cormorant Garamond",serif;font-size:clamp(32px,4.4vw,62px);line-height:1.06;max-width:900px;text-shadow:0 2px 30px rgba(0,0,0,.7)}
+.band p em{color:var(--sand)}
+/* cómo se compra bien */
+.checks{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:60px}
+.checks div{background:var(--bg);padding:40px 30px 44px;transition:background .25s}
+.checks div:hover{background:var(--bg2)}
+.checks i{font-style:normal;font-family:"Cormorant Garamond",serif;font-size:60px;color:var(--cu2);line-height:1;display:block;margin-bottom:22px}
+.checks h3{font-size:28px;margin-bottom:12px}
+.checks p{color:var(--muted);font-size:15.5px}
+.after{margin-top:36px;color:var(--sand);font-size:15px;letter-spacing:.06em;text-transform:uppercase}
+/* servicios */
+.serv{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:60px}
+.card{position:relative;min-height:440px;display:flex;align-items:flex-end;overflow:hidden;border:1px solid var(--line);background:#000}
+.card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62;transition:transform .9s,opacity .4s}
+.card:hover img{transform:scale(1.045);opacity:.5}
+.card:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,17,16,.1) 0%,rgba(18,17,16,.55) 45%,rgba(18,17,16,.96) 100%)}
+.card .body{position:relative;z-index:2;padding:38px}
+.card .n{font-size:12px;letter-spacing:.24em;color:var(--cu2);font-weight:600}
+.card h3{font-size:36px;margin:12px 0 12px}
+.card p{color:#CFC5B7;font-size:15.5px;max-width:470px}
+.card .tag{margin-top:18px;font-size:12.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--sand)}
+/* para quién */
+.fit{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:56px}
+.fit > div{padding:44px;border:1px solid var(--line);background:var(--bg2)}
+.fit .yes{border-color:rgba(196,111,60,.55)}
+.fit h3{font-size:32px;margin-bottom:22px}
 .fit ul{list-style:none}
-.fit li{padding:13px 0 13px 30px;border-top:1px solid var(--line);position:relative;color:var(--muted);font-size:15.5px}
-.fit li:before{content:"";position:absolute;left:0;top:22px;width:14px;height:1px;background:var(--cu)}
+.fit li{padding:14px 0 14px 30px;border-top:1px solid var(--line);position:relative;color:var(--muted);font-size:15.5px}
+.fit li:before{content:"";position:absolute;left:0;top:24px;width:14px;height:1px;background:var(--cu)}
 .fit .no li:before{background:var(--muted)}
-.quote{margin-top:44px;padding:36px 44px;border-left:2px solid var(--cu);font-family:"Cormorant Garamond",serif;font-size:28px;line-height:1.3;max-width:900px}
-/* steps */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px;border:1px solid var(--line)}
-.steps div{padding:38px 28px;border-right:1px solid var(--line)}
-.steps div:last-child{border-right:0}
-.steps b{display:block;font-family:"Cormorant Garamond",serif;font-size:54px;color:var(--cu2);line-height:1;margin-bottom:14px;font-weight:500}
-.steps h4{font-size:19px;margin-bottom:8px}
-.steps p{color:var(--muted);font-size:14.5px}
-/* gallery */
-.gal{columns:3;column-gap:18px;margin-top:56px}
-.gal figure{break-inside:avoid;margin:0 0 18px;position:relative;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
-.gal img{width:100%;transition:transform .6s}
-.gal figure:hover img{transform:scale(1.03)}
-.gal figcaption{padding:14px 16px;font-size:13.5px;color:var(--muted);border-top:1px solid var(--line)}
-.gal figcaption b{display:block;color:var(--ink);font-weight:500;font-size:14.5px}
+/* pasos */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);margin-top:60px;border-top:1px solid var(--line2)}
+.steps div{padding:34px 30px 0 0;position:relative}
+.steps div:before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--cu2)}
+.steps b{display:block;font-size:12px;letter-spacing:.24em;color:var(--cu2);margin-bottom:14px}
+.steps h4{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:28px;line-height:1.1;margin-bottom:10px}
+.steps p{color:var(--muted);font-size:15px}
+/* prueba */
+.proof{display:grid;grid-template-columns:repeat(12,1fr);gap:18px;margin-top:60px}
+.proof figure{position:relative;overflow:hidden;border:1px solid var(--line);background:var(--bg2);margin:0}
+.proof figure:nth-child(1){grid-column:span 7}.proof figure:nth-child(2){grid-column:span 5}
+.proof figure:nth-child(3),.proof figure:nth-child(4),.proof figure:nth-child(5){grid-column:span 4}
+.proof img{width:100%;height:100%;min-height:300px;max-height:460px;object-fit:cover;transition:transform .8s;filter:saturate(.82) contrast(1.04)}
+.proof figure:hover img{transform:scale(1.035)}
+.proof figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 20px 16px;font-size:13px;color:#CFC5B7;background:linear-gradient(0deg,rgba(18,17,16,.94),rgba(18,17,16,0))}
+.proof figcaption b{display:block;color:var(--ink);font-weight:500;font-size:15px}
+.who{margin-top:30px;color:var(--muted);font-size:15px}
+.who a{color:var(--sand);text-decoration:none;border-bottom:1px solid rgba(213,185,152,.4)}
 /* respaldo */
-.back{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
-.back img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center;border:1px solid var(--line)}
-.back ul{list-style:none;margin-top:26px;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px}
-.back li{padding-left:26px;position:relative;color:var(--muted);font-size:15px}
-.back li:before{content:"";position:absolute;left:0;top:12px;width:12px;height:1px;background:var(--cu)}
+.back{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
+.back ul{list-style:none;border-top:1px solid var(--line)}
+.back li{padding:20px 0;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:baseline;font-size:16.5px}
+.back li i{font-style:normal;font-family:"Cormorant Garamond",serif;color:var(--cu2);font-size:20px;min-width:30px}
 /* faq */
-.faq{max-width:880px;margin-top:40px}
+.faq{max-width:900px;margin-top:44px}
 .faq details{border-top:1px solid var(--line);padding:26px 0}
 .faq details:last-child{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;font-family:"Cormorant Garamond",serif;font-size:29px;display:flex;justify-content:space-between;gap:20px}
+.faq summary{cursor:pointer;list-style:none;font-family:"Cormorant Garamond",serif;font-size:29px;line-height:1.16;display:flex;justify-content:space-between;gap:20px}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary:after{content:"+";color:var(--cu2);font-family:Inter;font-size:26px}
+.faq summary:after{content:"+";color:var(--cu2);font-family:Inter;font-size:26px;line-height:1}
 .faq details[open] summary:after{content:"−"}
 .faq p{color:var(--muted);margin-top:14px;max-width:780px}
-/* diagnóstico */
-.cta-f{background:var(--panel);position:relative;overflow:hidden}
-.cta-f:before{content:"";position:absolute;inset:0;background:url('img/bg-maleta.jpg') center 75%/cover;opacity:.17}
-.cta-f .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:start}
-.box{border:1px solid var(--line);padding:40px;background:var(--bg)}
+/* cierre */
+.close{text-align:center;padding:150px 0;overflow:hidden;background:#000}
+.close .im{position:absolute;inset:0;background-size:cover;background-position:center 60%;opacity:.42}
+.close:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(18,17,16,.55) 0%,var(--bg) 78%)}
+.close .wrap{position:relative;z-index:2}
+.close .kicker{justify-content:center}
+.close h2{margin-left:auto;margin-right:auto;font-size:clamp(44px,6vw,84px)}
+.close .lead{margin:0 auto 38px;color:#CFC5B7}
+.close .scar{margin-top:22px;font-size:13.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--sand)}
+/* cuestionario */
+.cta-f{background:var(--panel);border-top:1px solid var(--line)}
+.cta-f .wrap{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
+.box{border:1px solid var(--line);padding:42px;background:var(--bg)}
 .quiz label{display:block;font-size:13px;letter-spacing:.04em;color:var(--sand);margin:18px 0 8px;font-weight:500}
-.quiz input,.quiz select{width:100%;background:var(--bg2);border:1px solid var(--line);color:var(--ink);padding:14px;font-size:16px;font-family:inherit;border-radius:4px}
+.quiz .q:first-child label{margin-top:0}
+.quiz input,.quiz select{width:100%;background:var(--bg2);border:1px solid var(--line);color:var(--ink);padding:14px;font-size:16px;font-family:inherit;border-radius:3px}
 .quiz select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--sand) 50%),linear-gradient(135deg,var(--sand) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 14px) 50%;background-size:6px 6px;background-repeat:no-repeat}
 .quiz input:focus,.quiz select:focus{outline:none;border-color:var(--cu)}
 .quiz .err{color:#E08A6A;font-size:14px;margin-top:12px}
-.result h3{font-size:30px;margin-bottom:12px}
+.result h3{font-size:32px;margin-bottom:12px}
 .result p{color:var(--muted);font-size:15.5px;margin-bottom:22px}
 .result .alt{margin:18px 0 0;font-size:14px}
 .result .alt a{color:var(--sand)}
-footer{padding:50px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
+footer{padding:56px 0 110px;border-top:1px solid var(--line);color:var(--muted);font-size:13.5px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
 footer a{text-decoration:none}
-.wa{position:fixed;right:18px;bottom:18px;z-index:20;display:none;align-items:center;gap:10px;background:#25D366;color:#0B1F12;font-weight:600;font-size:14px;padding:12px 16px;border-radius:999px;text-decoration:none;box-shadow:0 10px 30px rgba(0,0,0,.4)}
-.wa svg{width:20px;height:20px}
-@media(max-width:900px){
-  nav ul{display:none}
+footer .fine{width:100%;font-size:12px;opacity:.7}
+/* barra fija celular */
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(18,17,16,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.bar .btn{flex:1;padding:15px 10px;font-size:15px}
+.bar .w{flex:none;width:52px;padding:0;background:#1F8F4E}
+.bar svg{width:22px;height:22px}
+/* aparición */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:1000px){
+  nav ul,nav .btn{display:none}
   nav .wrap{height:64px}
-  .logo{font-size:15px;letter-spacing:.1em;white-space:nowrap}
-  nav .btn{display:none}
-  section{padding:72px 0}
-  .hero{min-height:0;display:flex;flex-direction:column}
-  .hero .wrap{order:1;padding-top:64px;padding-bottom:28px}
-  .hero .bg{order:2;position:relative;height:66vh;min-height:460px;margin:0 16px 10px;border:1px solid var(--line);overflow:hidden}
+  .logo{font-size:14px;letter-spacing:.12em;gap:10px}.logo img{height:38px}
+  section{padding:80px 0}
+  .wrap{padding:0 22px}
+  .hero{min-height:0;display:block}
+  .hero .wrap{padding-top:56px;padding-bottom:34px}
+  .hero .bg{position:relative;width:auto;height:54vh;min-height:360px;margin:0 16px 14px;border:1px solid var(--line)}
   .hero .bg img{object-position:50% 50%}
-  .hero .bg:after{background:linear-gradient(0deg,rgba(18,17,16,.45) 0%,rgba(18,17,16,0) 35%)}
-  .hero .cap{left:28px;right:auto;bottom:22px}
-  .stats .wrap{grid-template-columns:repeat(2,1fr)}.stats div{border-bottom:1px solid var(--line)}.stats div:nth-child(even){border-right:0}
-  .intro,.cards,.fit,.steps,.back,.cta-f .wrap{grid-template-columns:1fr}
-  .intro{gap:36px}.intro .pic{order:-1}
-  .steps div{border-right:0;border-bottom:1px solid var(--line)}
-  .back ul{grid-template-columns:1fr}
-  .quote{padding:26px 24px;font-size:24px}
-  .band{padding:100px 0}
-  .gal{columns:1}
+  .hero .bg:after{background:linear-gradient(0deg,rgba(18,17,16,.5) 0%,rgba(18,17,16,0) 40%)}
+  .hero .cap{left:36px;right:auto;bottom:34px}
+  .hero .cta .btn{width:100%}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}.stats div{border-bottom:1px solid var(--line);padding:26px 20px}.stats div:nth-child(even){border-right:0}.stats b{font-size:42px}
+  .prob .grid,.cards,.fit,.back,.cta-f .wrap{grid-template-columns:1fr;gap:40px}
+  .prob .stick{position:static}
+  .pains li{grid-template-columns:54px 1fr;padding:24px 0}.pains b{font-size:25px}
+  .way{font-size:23px;padding:24px}
+  .band{min-height:420px}.band .wrap{padding-top:150px;padding-bottom:56px}
+  .checks{grid-template-columns:1fr}.checks div{padding:30px 24px}.checks i{font-size:46px;margin-bottom:12px}
+  .cards{gap:18px}.card{min-height:380px}.card .body{padding:26px}.card h3{font-size:31px}
+  .fit > div{padding:30px 24px}
+  .steps{grid-template-columns:1fr;border-top:0;border-left:1px solid var(--line2);margin-left:4px}
+  .steps div{padding:0 0 34px 28px}.steps div:before{top:6px;left:-4px}
+  .proof{grid-template-columns:1fr}.proof figure{grid-column:auto!important}.proof img{min-height:240px;max-height:340px}
+  .faq summary{font-size:25px}
+  .close{padding:100px 0}
   .box{padding:28px 22px}
-  .wa{display:inline-flex}
+  .bar{display:flex}
 }
-@media(min-width:901px) and (max-width:1100px){.gal{columns:2}}
-@media(min-width:901px){
-  .hero{min-height:min(90vh,860px)}
-  .hero .bg{left:auto;right:0;width:64%}
-  .hero .bg img{object-position:38% 40%}
-  .hero .bg:after{background:linear-gradient(90deg,var(--bg) 0%,rgba(18,17,16,.82) 18%,rgba(18,17,16,.35) 40%,rgba(18,17,16,0) 62%),linear-gradient(0deg,var(--bg) 0%,rgba(18,17,16,0) 24%),linear-gradient(180deg,rgba(18,17,16,.45) 0%,rgba(18,17,16,0) 20%)}
-  .hero h1{max-width:620px}
-  .hero p{max-width:500px}
-  .hero .cap{right:52px;bottom:48px}
-}
-@media(min-width:901px) and (max-width:1228px){.hero .wrap{padding-left:24px}}
-.photo-bg{position:relative;overflow:hidden}
-.photo-bg .bgimg{position:absolute;inset:0;background-size:cover;background-position:center 35%;opacity:.14}
-.photo-bg:before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(180deg,var(--bg) 0%,rgba(18,17,16,0) 18%,rgba(18,17,16,0) 82%,var(--bg) 100%)}
-.photo-bg .wrap{z-index:2}
-.photo-bg .wrap{position:relative}
-.photo-bg .steps{background:rgba(18,17,16,.55);backdrop-filter:blur(2px)}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <a class="logo" href="#">Anyelo International</a>
-  <ul><li><a href="#que">Qué hago</a></li><li><a href="#como">Cómo trabajo</a></li><li><a href="#terreno">En terreno</a></li><li><a href="#faq">Preguntas</a></li></ul>
-  <a class="btn" href="#diagnostico" style="padding:12px 20px">Cuéntame tu proyecto</a>
+  <a class="logo" href="#"><img src="img/logo-as.png" alt="AS" width="92" height="92">Anyelo International</a>
+  <ul><li><a href="#problema">El problema</a></li><li><a href="#que">Qué hacemos</a></li><li><a href="#como">Cómo trabajamos</a></li><li><a href="#respaldo">Respaldo</a></li><li><a href="#faq">Preguntas</a></li></ul>
+  <a class="btn" href="https://calendly.com/anyelointernational/30min" target="_blank" rel="noopener" style="padding:12px 20px">Agendar asesoría gratis</a>
 </div></nav>
 
 <header class="hero">
-  <div class="bg"><picture><source media="(max-width: 900px)" srcset="img/hero-shanghai-movil.jpg"><img src="img/hero-shanghai.jpg" alt="Shanghái al atardecer" fetchpriority="high"></picture></div>
+  <div class="bg"><picture><source media="(max-width: 1000px)" srcset="img/hero-shanghai-movil.jpg"><img src="img/hero-shanghai.jpg" alt="Shanghái al atardecer" fetchpriority="high"></picture></div>
   <div class="wrap">
-    <div class="kicker">Negocios · China · Conexiones</div>
+    <div class="kicker">Comercio internacional con China</div>
     <h1>Conectando oportunidades <em>desde China.</em></h1>
-    <p>Soy Anyelo Silva. Conecto empresarios con proveedores confiables en China, minimizando riesgos. Vivo en China: soy los ojos y las manos de quienes confían en mí, con respaldo empresarial detrás.</p>
-    <div class="cta"><a class="btn" href="https://calendly.com/anyelointernational/30min" target="_blank" rel="noopener">Agendar asesoría gratis →</a><a class="btn ghost" href="#diagnostico">Cuéntame tu proyecto</a><a class="btn ghost" href="https://www.instagram.com/anyelo.international/" target="_blank" rel="noopener">Instagram · @anyelo.international</a></div>
+    <p class="q">¿Quieres comprar en China pero no sabes a quién le estás girando la plata?</p>
+    <p class="a">Haces bien en dudar. <b>Nosotros vamos a la fábrica antes de que pagues.</b></p>
+    <div class="cta"><a class="btn" href="https://calendly.com/anyelointernational/30min" target="_blank" rel="noopener">Agendar asesoría gratis →</a><a class="btn ghost" href="#diagnostico">Cuéntanos tu proyecto</a></div>
+    <div class="note"><i></i>30 minutos, sin costo. Tres espacios al día.</div>
   </div>
   <div class="cap">Shanghái · China</div>
 </header>
@@ -206,143 +239,185 @@ footer a{text-decoration:none}
   <div><b>+50</b><small>inspecciones en fábrica</small></div>
   <div><b>+50</b><small>contenedores despachados</small></div>
   <div><b>+20</b><small>ferias en 8 ciudades de China</small></div>
-  <div><b>25K</b><small>personas que siguen mi trabajo</small></div>
+  <div><b>25K</b><small>personas siguen nuestro trabajo</small></div>
 </div></div>
 
-<section id="soy"><div class="wrap intro">
-  <div>
-    <div class="kicker">Quién soy</div>
-    <h2>Tus ojos y tus manos en China.</h2>
-    <p class="lead">Soy Anyelo Silva, profesional en Administración de Negocios Internacionales. Vivo en China y trabajo dentro de una operación real de comercio exterior, día tras día: visitas a fábricas, desarrollo de nuevos productos, recorridos por mercados de miles de metros cuadrados, mesas de negociación, inspecciones de calidad y ferias internacionales donde se expone por primera vez hacia dónde van las industrias, lo último en productos y tecnología.</p>
-    <p class="lead">Lo que publico en redes es lo que veo todos los días. Lo que hacemos por quienes trabajan con nosotros es convertir esa ventaja en decisiones aquí, en China: qué fábrica sí, qué precio es real, qué cantidad tiene sentido y que la mercancía salga verificada, bien documentada y lista para tu proceso de importación.</p>
+<section id="problema" class="prob"><div class="wrap grid">
+  <div class="stick rv">
+    <div class="kicker">Lo que nadie te cuenta</div>
+    <h2>Comprar a ciegas en China sale caro.</h2>
+    <p class="lead">No es mala suerte. Es comprar desde lejos, por chat, sin nadie que vaya y mire.</p>
   </div>
-  <div class="pic"><img src="img/retrato-insignia.jpg" alt="Anyelo Silva en China"><span>Anyelo Silva · China</span></div>
+  <div class="rv">
+    <ul class="pains">
+      <li><div><b>El que te responde rápido casi nunca es la fábrica.</b><span>Es un intermediario, y su comisión va dentro de tu precio.</span></div></li>
+      <li><div><b>Las fotos y el catálogo no prueban nada.</b><span>Cualquiera las descarga y arma una oficina con ellas.</span></div></li>
+      <li><div><b>Giras el anticipo y el trato cambia.</b><span>Ya no contestan igual, y los tiempos empiezan a correrse.</span></div></li>
+      <li><div><b>La mercancía llega distinta a la muestra.</b><span>Nadie la revisó antes de embarcar.</span></div></li>
+      <li><div><b>El agente que prometió todo deja de responder.</b><span>Justo cuando aparece el problema.</span></div></li>
+    </ul>
+    <div class="way">Todo eso se resuelve de una sola forma. Teniendo a alguien en China que vaya, mire y responda.</div>
+  </div>
 </div></section>
 
-<section id="que" class="photo-bg"><div class="bgimg" style="background-image:url('img/bg-puerta.jpg');background-position:center 40%;opacity:.15"></div><div class="wrap">
-  <div class="kicker">Qué hago exactamente</div>
-  <h2>Tres formas de trabajar con nosotros.</h2>
-  <p class="lead">No vendo cursos ni "productos ganadores". Trabajamos con pocos proyectos a la vez para responder por cada uno. El alcance y la inversión de cada servicio los definimos juntos en la primera llamada.</p>
-  <div class="cards">
-    <div class="card"><img src="img/g-microfono.jpg" alt="" style="object-position:50% 25%"><div class="body"><div class="n">01</div><h3>Asesoría de abastecimiento</h3><p>Estructuramos tu proyecto, verificamos 2 a 3 fábricas reales para tu producto y te entregamos un reporte con precios, cantidades mínimas y tiempos de producción.</p><div class="price">Para quien ya sabe qué vende y quiere traerlo directo</div></div></div>
-    <div class="card"><img src="img/g-almuerzo.jpg" alt=""><div class="body"><div class="n">02</div><h3>Operación completa</h3><p>Sourcing, negociación en terreno, inspección en fábrica, consolidación y embarque desde China. Ejecutada con estructura corporativa, contratos y respaldo bancario internacional.</p><div class="price">Para órdenes de volumen · cotización por proyecto</div></div></div>
-    <div class="card"><img src="img/g-negociacion.jpg" alt=""><div class="body"><div class="n">03</div><h3>Marca propia desde China</h3><p>Del concepto a la primera importación: identidad, empaque, proveedores y control de calidad. El alcance depende de tu presupuesto y lo definimos juntos en la primera sesión.</p><div class="price">Para quien tiene el producto y el mercado definidos</div></div></div>
+<section class="band"><div class="im" style="background-image:url('img/ai-megafabrica.jpg')"></div><div class="wrap rv">
+  <p>Antes de girar un dólar, <em>alguien tiene que entrar a la fábrica.</em></p>
+</div></section>
+
+<section id="asi"><div class="wrap">
+  <div class="rv">
+    <div class="kicker">Así funciona</div>
+    <h2>Las cuatro cosas que se revisan antes de pagar.</h2>
+    <p class="lead">Esto es lo que separa una buena importación de una mala. Te lo contamos gratis, porque saberlo no es lo difícil. Lo difícil es estar aquí para hacerlo.</p>
+  </div>
+  <div class="checks rv">
+    <div><i>1</i><h3>Que sea fábrica de verdad</h3><p>Se visita. Se ve la planta, las máquinas y la gente trabajando tu producto.</p></div>
+    <div><i>2</i><h3>Que el precio sea real</h3><p>Un precio sin especificación, cantidad y empaque es un número inventado.</p></div>
+    <div><i>3</i><h3>Que quede por escrito</h3><p>Especificaciones, tiempos y pagos en un contrato, no en un chat.</p></div>
+    <div><i>4</i><h3>Que se inspeccione antes del saldo</h3><p>La mercancía se revisa en la fábrica, antes de que salga de China.</p></div>
+  </div>
+  <p class="after rv">Esto es lo que hacemos todos los días.</p>
+</div></section>
+
+<section id="que" class="serv"><div class="wrap">
+  <div class="rv">
+    <div class="kicker">Qué hacemos</div>
+    <h2>Tu operación en China, en manos de un equipo que está aquí.</h2>
+    <p class="lead">No vendemos cursos ni productos ganadores. Trabajamos para empresas y negocios que ya venden y quieren comprar mejor.</p>
+  </div>
+  <div class="cards rv">
+    <div class="card"><img src="img/ai-inspeccion.jpg" alt="" loading="lazy"><div class="body"><div class="n">01</div><h3>Estudio de proveedores</h3><p>Te presentamos 2 a 3 fábricas reales y verificadas para tu producto, con precios, cantidades mínimas y tiempos de producción. Lo que pagas por el estudio se abona a tu compra.</p><div class="tag">Para saber cuánto cuesta de verdad</div></div></div>
+    <div class="card"><img src="img/ai-puerto.jpg" alt="" loading="lazy"><div class="body"><div class="n">02</div><h3>Operación completa</h3><p>Buscamos la fábrica, negociamos en persona, inspeccionamos, consolidamos y embarcamos. Tú te dedicas a vender.</p><div class="tag">Con contratos y respaldo bancario internacional</div></div></div>
+    <div class="card"><img src="img/ai-maquinaria.jpg" alt="" loading="lazy"><div class="body"><div class="n">03</div><h3>Maquinaria y suministro</h3><p>Si tu empresa necesita una máquina, un insumo o bajar el costo de lo que ya compra, lo cotizamos directo en fábrica y te mostramos los números.</p><div class="tag">Para empresas y plantas de producción</div></div></div>
+    <div class="card"><img src="img/ai-consumo.jpg" alt="" loading="lazy"><div class="body"><div class="n">04</div><h3>Marca propia desde China</h3><p>Del concepto a tu primer pedido con tu marca. Identidad, empaque, fábrica y control de calidad.</p><div class="tag">Para quien tiene producto y mercado definidos</div></div></div>
   </div>
 </div></section>
 
 <section id="quien"><div class="wrap">
-  <div class="kicker">Para quién es esto</div>
-  <h2>Trabajo mejor con quien ya tiene un proyecto pensado.</h2>
-  <p class="lead">No necesitas tener todo resuelto. Sí necesitas saber qué vendes, a quién, y tener un proyecto que sabes que puedes explotar.</p>
-  <div class="fit">
+  <div class="rv">
+    <div class="kicker">Para quién es</div>
+    <h2>Para empresas y negocios con un proyecto real.</h2>
+    <p class="lead">No necesitas tener todo resuelto. Sí necesitas saber qué vendes y a quién. Lo demás lo resolvemos aquí.</p>
+  </div>
+  <div class="fit rv">
     <div class="yes"><h3>Encajamos si</h3><ul>
       <li>Te mueves en una industria o nicho que conoces y ya le vendes a alguien.</li>
-      <li>Tienes un producto o una línea definida que quieres traer directo de fábrica.</li>
+      <li>Tienes un producto, una línea o una máquina definida que quieres traer directo de fábrica.</li>
       <li>Quieres mejorar costos, ampliar referencias o crear tu marca propia.</li>
       <li>Tienes un plazo real en mente para tu próxima importación.</li>
-      <li>Valoras que alguien verifique en terreno antes de que pagues.</li>
+      <li>Valoras que alguien verifique en China antes de que pagues.</li>
     </ul></div>
     <div class="no"><h3>Todavía no es el momento si</h3><ul>
       <li>Estás explorando qué negocio montar y aún no tienes un producto en mente.</li>
-      <li>Buscas que te diga qué importar o cuál es "el producto ganador".</li>
+      <li>Buscas que te digan qué importar o cuál es "el producto ganador".</li>
       <li>Quieres réplicas de marcas o lo que esté de moda esta semana.</li>
-      <li>Solo necesitas resolver una duda puntual: para eso está mi contenido, que es gratis.</li>
+      <li>Solo necesitas resolver una duda puntual. Para eso está nuestro contenido, que es gratis.</li>
     </ul></div>
   </div>
 </div></section>
 
-<section id="como" class="photo-bg"><div class="bgimg" style="background-image:url('img/bg-muralla-paisaje.jpg');background-position:center 60%"></div><div class="wrap">
-  <div class="kicker">Cómo trabajamos</div>
-  <h2>Sin promesas vacías. Con un siguiente paso definido.</h2>
-  <div class="steps">
-    <div><b>1</b><h4>Cuéntame tu proyecto</h4><p>Cinco preguntas, dos minutos. Tú mismo ves si encajamos.</p></div>
-    <div><b>2</b><h4>Asesoría gratis</h4><p>30 minutos, sin costo. Conozco tu proyecto y te digo con honestidad cómo puedo ayudarte.</p></div>
-    <div><b>3</b><h4>Alcance y respaldo</h4><p>En esa llamada te presento el paso a paso, mi responsabilidad en el proceso y el respaldo empresarial con el que opero.</p></div>
-    <div><b>4</b><h4>Operación</h4><p>Verificación, cotización, inspección y embarque. Tú recibes; yo respondo.</p></div>
+<section id="como" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="rv">
+    <div class="kicker">Cómo trabajamos</div>
+    <h2>Sin promesas vacías. Con un siguiente paso definido.</h2>
+  </div>
+  <div class="steps rv">
+    <div><b>PASO 1</b><h4>Cuéntanos tu proyecto</h4><p>Cinco preguntas, dos minutos. Tú mismo ves si encajamos.</p></div>
+    <div><b>PASO 2</b><h4>Asesoría gratis</h4><p>30 minutos directo conmigo. Te digo con honestidad si te podemos ayudar y cómo.</p></div>
+    <div><b>PASO 3</b><h4>Alcance y números</h4><p>Te mostramos el paso a paso, de qué respondemos y cuánto cuesta, antes de que decidas.</p></div>
+    <div><b>PASO 4</b><h4>Operación</h4><p>Verificación, cotización, inspección y embarque. Tú recibes, nosotros respondemos.</p></div>
   </div>
 </div></section>
 
-<section id="terreno"><div class="wrap">
-  <div class="kicker">En terreno</div>
-  <h2>Lo que veo todos los días, tú lo recibes como ventaja.</h2>
-  <p class="lead">Ferias, fábricas, delegaciones y mesas de negociación. Esto no se aprende en un curso: se aprende estando aquí.</p>
-  <div class="gal">
-    <figure><img src="img/g-ciie-entrevista.jpg" alt=""><figcaption><b>CIIE · Shanghái</b>La feria de importación de productos extranjeros más grande de China</figcaption></figure>
-    <figure><img src="img/g-ace-shanghai.jpg" alt=""><figcaption><b>ACE 2026 · Feria Internacional de Agroquímicos</b>Shanghái, octubre 2026</figcaption></figure>
-    <figure><img src="img/g-camaras-yiwu.jpg" alt=""><figcaption><b>Mesa de trabajo con empresarios colombianos</b>Delegación de cámaras de comercio colombianas · Yiwu</figcaption></figure>
-    <figure><img src="img/g-ciie-necc.jpg" alt=""><figcaption><b>Centro Nacional de Exposiciones de Shanghái</b>Sede de la CIIE</figcaption></figure>
-    <figure><img src="img/g-fabrica-foshan.jpg" alt=""><figcaption><b>Verificación de fábricas</b>Foshan, Guangdong</figcaption></figure>
-    <figure><img src="img/g-pet-fair.jpg" alt=""><figcaption><b>Pet Fair Asia 2026</b>Shanghái</figcaption></figure>
-    <figure><img src="img/g-pudong.jpg" alt=""><figcaption><b>Conexiones mundiales</b>The Bund, Shanghái</figcaption></figure>
-    <figure><img src="img/g-certificado.jpg" alt=""><figcaption><b>Primer certificado de lengua y cultura china</b>Yiwu Industrial &amp; Commercial College</figcaption></figure>
-    <figure><img src="img/g-feria-stand.jpg" alt=""><figcaption><b>Recorriendo pabellones</b>Cada feria es un mapa de tendencias</figcaption></figure>
-    <figure><img src="img/g-chongqing-world.jpg" alt=""><figcaption><b>Chongqing</b>El mundo es de quien va a buscarlo.</figcaption></figure>
+<section id="terreno" style="border-top:1px solid var(--line)"><div class="wrap">
+  <div class="rv">
+    <div class="kicker">En terreno</div>
+    <h2>Estamos donde se fabrica.</h2>
+    <p class="lead">Fábricas, bodegas, ferias y mesas de negociación. Estas fotos son nuestras, de operaciones reales.</p>
   </div>
+  <div class="proof rv">
+    <figure><img src="img/real-cargue-1.jpg" alt="Cargue de contenedor en bodega" loading="lazy"><figcaption><b>Cargue de contenedor</b>Bodega de consolidación · China</figcaption></figure>
+    <figure><img src="img/real-cargue-2.jpg" alt="Mercancía entrando al contenedor" loading="lazy"><figcaption><b>Mercancía revisada antes de embarcar</b>Septiembre 2026</figcaption></figure>
+    <figure><img src="img/g-fabrica-foshan.jpg" alt="Verificación de fábrica en Foshan" loading="lazy" style="object-position:50% 30%"><figcaption><b>Verificación de fábrica</b>Foshan, Guangdong</figcaption></figure>
+    <figure><img src="img/g-negociacion.jpg" alt="Mesa de negociación" loading="lazy"><figcaption><b>Negociación en persona</b>Con el proveedor, en su idioma</figcaption></figure>
+    <figure><img src="img/g-camaras-yiwu.jpg" alt="Delegación de cámaras de comercio colombianas en Yiwu" loading="lazy"><figcaption><b>Empresarios colombianos en Yiwu</b>Delegación de cámaras de comercio</figcaption></figure>
+  </div>
+  <p class="who rv">Anyelo Silva dirige la operación desde China. Lo que hacemos cada día está en <a href="https://www.instagram.com/anyelo.international/" target="_blank" rel="noopener">@anyelo.international</a></p>
 </div></section>
 
-<section id="respaldo" class="photo-bg"><div class="bgimg" style="background-image:url('img/bg-chongqing-skyline.jpg');background-position:center 58%;opacity:.24"></div><div class="wrap back">
-  <div>
+<section id="respaldo" class="serv"><div class="wrap back">
+  <div class="rv">
     <div class="kicker">Respaldo corporativo</div>
-    <h2 style="font-size:46px">La estructura detrás de Anyelo International.</h2>
-    <p class="lead">Opero de la mano de un grupo empresarial de comercio internacional con más de 15 años de experiencia en China. Contamos con oficinas en Hong Kong, Shanghái, Yiwu y Bogotá (Colombia), entidad legal 100% china, respaldo bancario y financiero en Hong Kong y acreditación institucional para atender compradores de Latinoamérica. Los proyectos que lo requieren se ejecutan con esa estructura. El alcance completo de esta estructura empresarial te lo presento a detalle en nuestra primera conversación.</p>
-    <ul>
-      <li>Más de 15 años de experiencia en China</li>
-      <li>Oficinas en Hong Kong, Shanghái, Yiwu y Bogotá</li>
-      <li>Entidad legal 100% china</li>
-      <li>Respaldo bancario y financiero en Hong Kong</li>
-      <li>Acreditación institucional para compradores de Latinoamérica</li>
-      <li>Contratos, inspecciones, consolidación y embarque</li>
-    </ul>
+    <h2>No eres tú solo contra una fábrica al otro lado del mundo.</h2>
+    <p class="lead">Detrás de Anyelo International hay un grupo empresarial de comercio internacional con más de 15 años en China. En la asesoría gratis te lo presentamos a detalle.</p>
   </div>
-  <img src="img/g-camaras-yiwu.jpg" alt="Mesa de trabajo con empresarios colombianos en Yiwu">
+  <ul class="rv">
+    <li><i>01</i>Más de 15 años de experiencia en China</li>
+    <li><i>02</i>Oficinas en Hong Kong, Shanghái, Yiwu y Bogotá</li>
+    <li><i>03</i>Entidad legal 100% china</li>
+    <li><i>04</i>Respaldo bancario y financiero en Hong Kong</li>
+    <li><i>05</i>Acreditación institucional para compradores de Latinoamérica</li>
+    <li><i>06</i>Contratos, inspecciones, consolidación y embarque</li>
+  </ul>
 </div></section>
 
 <section id="faq"><div class="wrap">
-  <div class="kicker">Preguntas frecuentes</div>
-  <h2>Antes de escribirme.</h2>
-  <div class="faq">
-    <details open><summary>¿Qué producto me recomiendas importar?</summary><p>Recomendarte un producto sería una irresponsabilidad de mi parte, porque no sé en qué eres bueno vendiendo tú. Primero hay que conocer tu industria, tu mercado y a quién le vendes. Cuando tengas eso, ahí sí pensamos en China. Antes de eso, cualquier "producto ganador" que te den es una apuesta con tu plata.</p></details>
-    <details><summary>¿La primera llamada tiene costo?</summary><p>No. Son 30 minutos gratis. Conozco tu proyecto y te explico el paso a paso, el alcance de cada servicio, mi responsabilidad en el proceso y el respaldo con el que opero. Los servicios posteriores tienen su propio costo, y lo conoces antes de decidir.</p></details>
+  <div class="rv">
+    <div class="kicker">Preguntas frecuentes</div>
+    <h2>Antes de escribirnos.</h2>
+  </div>
+  <div class="faq rv">
+    <details open><summary>¿Por qué no comprar directo por Alibaba?</summary><p>Puedes. El riesgo es que no sabes si del otro lado hay una fábrica o una oficina con un catálogo. Nosotros vamos y lo comprobamos.</p></details>
+    <details><summary>¿Qué producto me recomiendan importar?</summary><p>Recomendarte un producto sería una irresponsabilidad de nuestra parte, porque no sabemos en qué eres bueno vendiendo tú. Primero hay que conocer tu industria, tu mercado y a quién le vendes. Cuando tengas eso, ahí sí pensamos en China.</p></details>
+    <details><summary>¿La primera llamada tiene costo?</summary><p>No. Son 30 minutos gratis conmigo. Te explico el paso a paso, el alcance de cada servicio, de qué respondemos y el respaldo con el que trabajamos. Los servicios después tienen su propio costo, y lo conoces antes de decidir.</p></details>
     <details><summary>¿Qué le pasa a la mayoría de los que importan por primera vez?</summary><p>Compran a un intermediario creyendo que es fábrica, no inspeccionan, y el problema aparece cuando el contenedor ya está en el puerto. Ahí ya no hay a quién reclamarle.</p></details>
-    <details><summary>¿Necesito tener el presupuesto definido?</summary><p>No necesariamente. Muchas veces el presupuesto se aterriza cuando conoces el precio real del producto en fábrica. Lo que sí necesitas es el producto y el mercado claros. Como referencia, las importaciones que acompaño parten de los 5.000 USD de primera orden.</p></details>
-    <details><summary>¿Me das precios por WhatsApp?</summary><p>No, porque un precio sin producto, especificación y volumen es un número inventado. Cuéntame tu proyecto y en la llamada hablamos con datos reales.</p></details>
-    <details><summary>¿Trabajas solo con empresas o también con personas naturales?</summary><p>Con ambos, si el proyecto es serio, el producto está definido y hay un mercado real detrás.</p></details>
-    <details><summary>¿Haces inspecciones en persona?</summary><p>Sí. En Yiwu y en cualquier ciudad de China a la que haya que volar.</p></details>
-    <details><summary>¿Vendes cursos o me ayudas a irme a vivir a China?</summary><p>No. Lo que sé de vivir aquí lo cuento gratis en mis videos. Mi trabajo es que tu importación salga bien.</p></details>
+    <details><summary>¿Necesito tener el presupuesto definido?</summary><p>No necesariamente. Muchas veces el presupuesto se aterriza cuando conoces el precio real en fábrica. Como referencia, las importaciones que acompañamos parten de los 5.000 USD de primera orden.</p></details>
+    <details><summary>¿Me dan precios por WhatsApp?</summary><p>No, porque un precio sin producto, especificación y volumen es un número inventado. Cuéntanos tu proyecto y en la llamada hablamos con datos reales.</p></details>
+    <details><summary>¿Trabajan solo con empresas o también con personas naturales?</summary><p>Con ambos, si el proyecto es serio, el producto está definido y hay un mercado real detrás.</p></details>
+    <details><summary>¿Hacen inspecciones en persona?</summary><p>Sí. Nuestro equipo va a la fábrica, en Yiwu o en la ciudad de China donde esté tu proveedor.</p></details>
+    <details><summary>¿Venden cursos o ayudan a irse a vivir a China?</summary><p>No. Lo que sabemos de China lo contamos gratis en los videos. Nuestro trabajo es que tu importación salga bien.</p></details>
   </div>
 </div></section>
 
+<section class="close"><div class="im" style="background-image:url('img/ai-puerto.jpg')"></div><div class="wrap rv">
+  <div class="kicker">El primer paso</div>
+  <h2>El primer paso no cuesta nada.</h2>
+  <p class="lead">30 minutos conmigo. Me cuentas qué quieres traer y te digo si es viable, cuánto puede costar y por dónde empezar.</p>
+  <a class="btn" href="https://calendly.com/anyelointernational/30min" target="_blank" rel="noopener">Agendar asesoría gratis →</a>
+  <div class="scar">Atiendo tres asesorías al día</div>
+</div></section>
+
 <section class="cta-f" id="diagnostico"><div class="wrap">
-  <div>
-    <div class="kicker">Cuéntame tu proyecto</div>
+  <div class="rv">
+    <div class="kicker">Cuéntanos tu proyecto</div>
     <h2>Cinco preguntas. Tú mismo ves si encajamos.</h2>
-    <p class="lead">Si tu proyecto encaja, agendas directo tu asesoría gratis conmigo. Si todavía no, te lo digo con honestidad y te dejo por dónde empezar.</p>
+    <p class="lead">Si tu proyecto encaja, agendas directo tu asesoría gratis. Si todavía no, te lo decimos con honestidad y te dejamos por dónde empezar.</p>
   </div>
   <div>
   <form class="box quiz" id="quiz" novalidate>
     <div class="q"><label>1. ¿Cuál describe mejor tu caso hoy?</label>
-      <select name="caso" required><option value="">Elige una opción</option><option value="vendo">Ya vendo y quiero importar directo de fábrica</option><option value="empresa">Tengo empresa y quiero bajar costos o ampliar referencias</option><option value="marca">Quiero crear una marca propia con un producto definido</option><option value="importo">Ya importo y necesito verificar fábricas o inspeccionar</option><option value="explorando">Estoy explorando, aún no tengo producto</option></select></div>
-    <div class="q"><label>2. ¿Qué producto o línea quieres traer?</label><input name="producto" placeholder="Sé lo más específico posible" required></div>
+      <select name="caso" required><option value="">Elige una opción</option><option value="vendo">Ya vendo y quiero importar directo de fábrica</option><option value="empresa">Tengo empresa y quiero bajar costos o ampliar referencias</option><option value="maquinaria">Mi empresa necesita maquinaria o insumos</option><option value="marca">Quiero crear una marca propia con un producto definido</option><option value="importo">Ya importo y necesito verificar fábricas o inspeccionar</option><option value="explorando">Estoy explorando, aún no tengo producto</option></select></div>
+    <div class="q"><label>2. ¿Qué producto, línea o máquina quieres traer?</label><input name="producto" placeholder="Sé lo más específico posible" required></div>
     <div class="q"><label>3. ¿A quién le vendes o le venderías, y en qué país?</label><input name="mercado" placeholder="Ej. tiendas de mascotas en Bogotá, por mayor y por redes" required></div>
     <div class="q"><label>4. ¿Has importado desde China antes?</label>
       <select name="experiencia" required><option value="">Elige una opción</option><option value="varias">Sí, varias veces</option><option value="una">Sí, una vez</option><option value="nunca">No, sería la primera</option></select></div>
     <div class="q"><label>5. ¿Para cuándo necesitas el producto?</label>
       <select name="plazo" required><option value="">Elige una opción</option><option value="mes">Este mes</option><option value="1-3">En 1 a 3 meses</option><option value="3-6">En 3 a 6 meses</option><option value="explorando">Aún no lo sé, solo estoy explorando</option></select></div>
-    <div class="q"><label>Opcional: si ya lo tienes estimado, ¿presupuesto para la primera orden?</label>
+    <div class="q"><label>Opcional. Si ya lo tienes estimado, ¿presupuesto para la primera orden?</label>
       <select name="presupuesto"><option value="">Aún no lo sé (está bien)</option><option value="<5k">Menos de 5.000 USD</option><option value="5-15k">5.000 a 15.000 USD</option><option value="15-50k">15.000 a 50.000 USD</option><option value=">50k">Más de 50.000 USD</option></select></div>
     <div style="margin-top:26px"><button class="btn" type="submit">Ver si encajamos →</button></div>
     <p class="err" id="qerr" hidden>Responde las cinco preguntas para continuar.</p>
   </form>
   <div class="box result" id="res-si" hidden>
     <h3>Tu proyecto encaja. Hablemos.</h3>
-    <p>Agenda tu asesoría gratis de 30 minutos. Conozco tu proyecto, te presento el paso a paso, el alcance, mi responsabilidad en el proceso y el respaldo con el que opero. Sales sabiendo exactamente cuál es el siguiente paso.</p>
+    <p>Agenda tu asesoría gratis de 30 minutos conmigo. Me cuentas tu proyecto y te muestro el paso a paso, de qué respondemos y el respaldo con el que trabajamos. Sales sabiendo cuál es tu siguiente paso.</p>
     <a class="btn" id="btn-cal" href="https://calendly.com/anyelointernational/30min" target="_blank" rel="noopener">Agendar asesoría gratis →</a>
-    <p class="alt">¿Prefieres escribirme? <a href="mailto:support@anyelointernational.com">support@anyelointernational.com</a> · WhatsApp <a href="https://wa.me/8618205891944" target="_blank" rel="noopener">China</a> · <a href="https://wa.me/message/ZZHAI3IR7BRHH1" target="_blank" rel="noopener">Colombia</a></p>
+    <p class="alt">¿Prefieres escribirnos? <a href="mailto:support@anyelointernational.com">support@anyelointernational.com</a> · WhatsApp <a href="https://wa.me/8618205891944" target="_blank" rel="noopener">China</a> · <a href="https://wa.me/message/ZZHAI3IR7BRHH1" target="_blank" rel="noopener">Colombia</a></p>
   </div>
   <div class="box result" id="res-no" hidden>
-    <h3>Gracias por contarme. Todavía no es el momento, y está bien.</h3>
-    <p>Por lo que me cuentas, estás en la etapa de definir el producto y el mercado. No puedo decirte qué importar, porque no sé en qué eres bueno vendiendo tú, pero sí puedo acompañarte desde lejos: todo lo que aprendo aquí lo publico gratis. Cuando tengas el proyecto claro, vuelve y agenda.</p>
-    <a class="btn ghost" href="https://www.instagram.com/anyelo.international/" target="_blank" rel="noopener">Seguir mi contenido →</a>
+    <h3>Gracias por contarnos. Todavía no es el momento, y está bien.</h3>
+    <p>Por lo que nos cuentas, estás en la etapa de definir el producto y el mercado. No podemos decirte qué importar, porque no sabemos en qué eres bueno vendiendo tú. Lo que sí podemos es acompañarte desde lejos, porque todo lo que aprendemos aquí lo publicamos gratis. Cuando tengas el proyecto claro, vuelve y agenda.</p>
+    <a class="btn ghost" href="https://www.instagram.com/anyelo.international/" target="_blank" rel="noopener">Seguir el contenido →</a>
     <p class="alt"><a href="#" id="again">Volver a responder</a></p>
   </div>
   </div>
@@ -351,10 +426,14 @@ footer a{text-decoration:none}
 <footer><div class="wrap">
   <div>Anyelo International · China · 2026</div>
   <div><a href="mailto:support@anyelointernational.com">support@anyelointernational.com</a> · <a href="https://www.instagram.com/anyelo.international/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.linkedin.com/in/anyelosilva10" target="_blank" rel="noopener">LinkedIn</a> · WhatsApp <a href="https://wa.me/8618205891944" target="_blank" rel="noopener">China</a> / <a href="https://wa.me/message/ZZHAI3IR7BRHH1" target="_blank" rel="noopener">Colombia</a></div>
-  <div>No vendo cursos ni prometo ganancias.</div>
+  <div>No vendemos cursos ni prometemos ganancias.</div>
+  <div class="fine">Las fotos de la sección En terreno son reales. Las demás imágenes de fábricas y puertos son ilustrativas.</div>
 </div></footer>
 
-<a class="wa" href="https://wa.me/8618205891944" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg>Escríbeme</a>
+<div class="bar">
+  <a class="btn" href="https://calendly.com/anyelointernational/30min" target="_blank" rel="noopener">Agendar asesoría gratis</a>
+  <a class="btn w" href="https://wa.me/8618205891944" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 12 12 0 0 0 4.6 4c.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a>
+</div>
 
 <script>
 // Link de Calendly (asesoría gratis de 30 min). Si se vacía, el botón abre WhatsApp China.
@@ -374,11 +453,18 @@ var WA_CHINA = "https://wa.me/8618205891944";
     if(encaja){
       var resumen='Caso: '+caso+' | Producto: '+prod+' | Mercado: '+merc+' | Experiencia: '+exp+' | Plazo: '+plazo+(pres?' | Presupuesto: '+pres:'');
       var b=document.getElementById('btn-cal');
-      b.href = CALENDLY_URL ? CALENDLY_URL+(CALENDLY_URL.indexOf('?')>-1?'&':'?')+'a1='+encodeURIComponent(resumen) : WA_CHINA+'?text='+encodeURIComponent('Hola Anyelo, respondí el cuestionario en tu web y encajo. '+resumen);
+      b.href = CALENDLY_URL ? CALENDLY_URL+(CALENDLY_URL.indexOf('?')>-1?'&':'?')+'a1='+encodeURIComponent(resumen) : WA_CHINA+'?text='+encodeURIComponent('Hola, respondí el cuestionario en la web y encajo. '+resumen);
       si.hidden=false; si.scrollIntoView({behavior:'smooth',block:'center'});
     } else { no.hidden=false; no.scrollIntoView({behavior:'smooth',block:'center'}); }
   });
   document.getElementById('again').addEventListener('click',function(e){e.preventDefault();no.hidden=true;f.hidden=false;f.scrollIntoView({behavior:'smooth',block:'start'});});
+})();
+// Aparición suave al hacer scroll
+(function(){
+  var els=document.querySelectorAll('.rv');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+  els.forEach(function(e){io.observe(e)});
 })();
 </script>
 </body>
