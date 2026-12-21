@@ -440,12 +440,12 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
     <div class="q"><label>Nombre de tu empresa o negocio</label><input name="empresa" autocomplete="organization" required></div>
     <div class="q"><label>1. ¿Qué producto o industria te interesa importar?</label><input name="producto" placeholder="Sé lo más específico posible" required></div>
     <div class="q"><label>2. ¿Ya importas actualmente o sería tu primera importación?</label>
-      <select name="experiencia" required><option value="">Elige una opción</option><option value="ya importo">Ya importo</option><option value="primera importación">Sería mi primera importación</option></select></div>
+      <select name="experiencia" required><option value="">Elige una opción</option><option>Ya importo</option><option>Sería mi primera importación</option></select></div>
     <div class="q"><label>3. ¿A qué país va dirigido?</label><input name="pais" placeholder="Ej. Colombia" required></div>
     <div class="q"><label>4. ¿Qué necesitas exactamente?</label>
-      <select name="necesidad" required><option value="">Elige una opción</option><option value="proveedor y cotización">Proveedor y cotización en China</option><option value="proceso completo">El proceso completo hasta mi país</option><option value="aún sin producto claro, quiere aprender cómo se importa">Aún no tengo un producto claro, quiero aprender cómo se importa</option></select></div>
+      <select name="necesidad" required><option value="">Elige una opción</option><option>Proveedor y cotización en China</option><option>El proceso completo hasta mi país</option><option>Aún no tengo un producto claro, quiero aprender cómo se importa</option></select></div>
     <div class="q"><label>5. ¿Tienes en mente un presupuesto inicial para tu primera compra?</label>
-      <select name="presupuesto" required><option value="">Elige una opción</option><option value="<5k">Menos de 5.000 USD</option><option value="5-15k">5.000 a 15.000 USD</option><option value="15-50k">15.000 a 50.000 USD</option><option value=">50k">Más de 50.000 USD</option><option value="sin definir">Aún no lo tengo definido</option></select></div>
+      <select name="presupuesto" required><option value="">Elige una opción</option><option>Menos de 5.000 USD</option><option>5.000 a 15.000 USD</option><option>15.000 a 50.000 USD</option><option>Más de 50.000 USD</option><option>Aún no lo tengo definido</option></select></div>
     <div style="margin-top:26px"><button class="btn" type="submit">Continuar →</button></div>
     <p class="err" id="qerr" hidden>Completa todos los campos para continuar.</p>
   </form>
@@ -494,7 +494,7 @@ var WA_CHINA = "https://wa.me/8618205891944";
     if(encaja){
       var resumen='Empresa: '+emp+' | Producto: '+prod+' | '+exp+' | País: '+pais+' | Necesita: '+nec+' | Presupuesto: '+pres;
       var b=document.getElementById('btn-cal');
-      b.href = CALENDLY_URL ? CALENDLY_URL+(CALENDLY_URL.indexOf('?')>-1?'&':'?')+'name='+encodeURIComponent(nom)+'&a1='+encodeURIComponent(resumen) : WA_CHINA+'?text='+encodeURIComponent('Hola, respondí el cuestionario en la web y encajo. '+resumen);
+      b.href = CALENDLY_URL ? CALENDLY_URL+(CALENDLY_URL.indexOf('?')>-1?'&':'?')+'name='+encodeURIComponent(nom)+[emp,prod,exp,pais,nec,pres].map(function(v,i){return '&a'+(i+1)+'='+encodeURIComponent(v);}).join('') : WA_CHINA+'?text='+encodeURIComponent('Hola, respondí el cuestionario en la web y encajo. '+resumen);
       si.hidden=false; si.scrollIntoView({behavior:'smooth',block:'center'});
     } else { no.hidden=false; no.scrollIntoView({behavior:'smooth',block:'center'}); }
   });
