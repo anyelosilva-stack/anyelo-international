@@ -431,8 +431,8 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
   <div class="rv">
     <div class="kicker">Antes de agendar</div>
     <h2>Cuéntanos tu proyecto.</h2>
-    <p class="lead">La asesoría es para empresas y negocios con un producto o una industria definidos. Con tus respuestas llegamos preparados a la llamada.</p>
-    <p class="lead">No es una clase de cómo importar, y no recomendamos qué producto traer.</p>
+    <p class="lead">Aprovecha este espacio para conocer más del proceso de importación desde China, resolver tus dudas, ver en qué punto estás y cuáles son los pasos a seguir.</p>
+    <p class="lead">Con tus respuestas llegamos preparados a la llamada.</p>
   </div>
   <div>
   <form class="box quiz" id="quiz" novalidate>
@@ -443,7 +443,7 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
       <select name="experiencia" required><option value="">Elige una opción</option><option value="ya importo">Ya importo</option><option value="primera importación">Sería mi primera importación</option></select></div>
     <div class="q"><label>3. ¿A qué país va dirigido?</label><input name="pais" placeholder="Ej. Colombia" required></div>
     <div class="q"><label>4. ¿Qué necesitas exactamente?</label>
-      <select name="necesidad" required><option value="">Elige una opción</option><option value="proveedor y cotización">Proveedor y cotización en China</option><option value="proceso completo">El proceso completo hasta mi país</option><option value="aprender">Aprender cómo se importa</option></select></div>
+      <select name="necesidad" required><option value="">Elige una opción</option><option value="proveedor y cotización">Proveedor y cotización en China</option><option value="proceso completo">El proceso completo hasta mi país</option><option value="aún sin producto claro, quiere aprender cómo se importa">Aún no tengo un producto claro, quiero aprender cómo se importa</option></select></div>
     <div class="q"><label>5. ¿Tienes en mente un presupuesto inicial para tu primera compra?</label>
       <select name="presupuesto" required><option value="">Elige una opción</option><option value="<5k">Menos de 5.000 USD</option><option value="5-15k">5.000 a 15.000 USD</option><option value="15-50k">15.000 a 50.000 USD</option><option value=">50k">Más de 50.000 USD</option><option value="sin definir">Aún no lo tengo definido</option></select></div>
     <div style="margin-top:26px"><button class="btn" type="submit">Continuar →</button></div>
@@ -457,7 +457,7 @@ footer .fine{width:100%;font-size:12px;opacity:.7}
   </div>
   <div class="box result" id="res-no" hidden>
     <h3>Gracias por contarnos. Todavía no es el momento, y está bien.</h3>
-    <p>La asesoría es para negocios que ya tienen un producto o una industria definidos. No damos clases de importación ni podemos decirte qué importar, porque no sabemos en qué eres bueno vendiendo tú. Lo que aprendemos aquí lo publicamos gratis. Cuando tengas el proyecto claro, vuelve y agenda.</p>
+    <p>Todos empezamos desde algún punto. Lo que aprendemos aquí lo publicamos gratis. Cuando tengas el proyecto más claro, vuelve y agenda.</p>
     <a class="btn ghost" href="https://www.instagram.com/anyelo.international/" target="_blank" rel="noopener">Seguir el contenido →</a>
     <p class="alt"><a href="#" id="again">Volver a responder</a></p>
   </div>
@@ -489,7 +489,7 @@ var WA_CHINA = "https://wa.me/8618205891944";
     if(!nom||!emp||!prod||!exp||!pais||!nec||!pres){err.hidden=false;return;}
     err.hidden=true;
     var vago=/^(no s[eé]|a[uú]n no|nada|ningun[oa]|no lo s[eé]|no tengo|n\/?a$)/i;
-    var encaja = nec!=='aprender' && !vago.test(prod) && prod.length>=3 && !vago.test(emp) && emp.length>=2;
+    var encaja = true;
     f.hidden=true;
     if(encaja){
       var resumen='Empresa: '+emp+' | Producto: '+prod+' | '+exp+' | País: '+pais+' | Necesita: '+nec+' | Presupuesto: '+pres;
